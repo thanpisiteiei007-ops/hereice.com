@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+nav{
+    padding: 1rem;
+    background-color: rgb(32, 31, 28);
+}
+
+.nav-con{
+    display: flex;
+    justify-content: space-between;
+}
+
+.รวมเหี้ยไอซ์ a{
+    font-size: 2rem;
+    color: azure;
+    text-decoration: none;
+}
+.menu {
+display: flex;
+list-style: none;
+align-items: center;
+}
+
+.menu li {
+margin: 0 1rem;
+}
+
+.menu li a {
+color: azure;
+text-decoration: none;
+}
+
+.maincontent{
+    background-color: rgb(190, 187, 187);
+}
+.maincontent-con{
+    display: flex;
+}
+.maincontent-info{
+    width: 100%;
+    padding: 2rem;
+}
+
+.maincontent-info h3{
+    font-size: 2rem;
+}
+
+.maincontent-info p{
+    margin: 1rem 0;
+}
+.maincontent-info .maincontent-btn{
+    background-color: chocolate;
+    color: aliceblue;
+    padding: 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+  
+.maincontent-img img {
+  max-width: 100%;
+  height: auto;
+}   
